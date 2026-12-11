@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>社長のTEChoo｜取材・掲載のご案内（無料）</title>
+<title>社長のTEChoo｜経営者・個人事業主のためのお試し手帳（無料）</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Old+Mincho:wght@600;700&family=Klee+One:wght@400;600&display=swap">
@@ -66,7 +66,7 @@ header .btn{min-height:46px;padding:0 22px;font-size:14px}
 .target{display:inline-block;background:var(--ink);color:#fff;font-size:14px;font-weight:700;padding:6px 16px;border-radius:999px}
 .hero .motto{font-family:var(--num);font-style:italic;font-size:19px;letter-spacing:.06em;margin-top:26px}
 .hero h1{font-size:clamp(34px,5vw,58px);line-height:1.35;font-weight:700;letter-spacing:.03em;margin-top:10px}
-.hero h1 .s{display:block;font-size:.5em;font-weight:500;letter-spacing:.04em;margin-bottom:10px}
+.hero h1 .s{display:block;font-size:.44em;font-weight:500;letter-spacing:.04em;margin-bottom:10px}
 .hero .sub{font-size:17px;margin-top:22px;max-width:30em}
 .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .badges li{background:rgba(255,255,255,.55);border:1px solid rgba(43,35,28,.18);border-radius:8px;padding:8px 14px;font-size:14px;font-weight:500}
@@ -74,6 +74,7 @@ header .btn{min-height:46px;padding:0 22px;font-size:14px}
 .hero-cta{display:flex;align-items:center;flex-wrap:wrap;gap:20px 28px;margin-top:34px}
 .hero-cta .cta-note{color:var(--fg);opacity:.8;width:100%;margin-top:0}
 .hero-visual{align-self:end;padding-bottom:0}
+.hero .wrap>div:first-child{padding-bottom:64px}
 @media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero-visual{margin-top:8px}}
 
 /* planner illustration */
@@ -257,6 +258,79 @@ footer.site .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-
   footer.site{padding-bottom:100px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* ---- trial version additions ---- */
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px;max-width:560px}
+.path{display:flex;flex-direction:column;gap:2px;background:var(--paper);border:2px solid transparent;border-radius:14px;padding:16px 18px;text-decoration:none;box-shadow:0 6px 18px rgba(60,40,20,.12);transition:border-color .15s,transform .15s}
+.path:hover{border-color:var(--ink);transform:translateY(-1px)}
+.path:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.path .k{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.06em}
+.path b{font-size:18px}
+.path span.d{font-size:13px;color:var(--muted);line-height:1.6}
+.path .go{margin-top:8px;font-size:14px;font-weight:700;display:flex;align-items:center;gap:6px}
+.path .go::after{content:"→"}
+@media (max-width:520px){.paths{grid-template-columns:1fr}}
+
+.refills{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
+.refill{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.refill .thumb{background:var(--desk);padding:26px 30px 0;height:210px;overflow:hidden}
+.refill .sheet{background:#fffdf9;height:100%;border-radius:4px 4px 0 0;box-shadow:var(--shadow);padding:14px 16px;font-size:10.5px;line-height:1.5;position:relative}
+.refill .sheet::before{content:"";position:absolute;left:6px;top:14px;bottom:0;width:4px;background:radial-gradient(circle,#d8cfc2 2px,transparent 2.5px) 0 0/4px 22px repeat-y}
+.sheet .st{font-family:var(--num);font-size:15px;border-bottom:1.3px solid var(--fg);padding-bottom:3px;margin-bottom:6px;display:flex;justify-content:space-between;align-items:baseline}
+.sheet .st small{font-family:var(--sans);font-size:9px;color:var(--muted)}
+.sheet .lines{height:120px;background:repeating-linear-gradient(transparent 0 17px,#ece5d9 17px 18px)}
+.sheet .hand{font-family:var(--hand);color:#2f3e63;font-size:11px}
+.sheet table{width:100%;border-collapse:collapse;font-size:9.5px}
+.sheet td,.sheet th{border:1px solid #e3dbcf;padding:3px 4px;text-align:left;font-weight:400}
+.sheet th{background:#f4efe7;color:var(--muted)}
+.sheet .g2{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.sheet .g2 div{border:1px solid #e3dbcf;border-radius:3px;padding:4px 6px;min-height:44px}
+.sheet .g2 p{font-size:9px;color:var(--muted)}
+.refill .body{padding:18px 22px 22px}
+.refill .who{display:flex;gap:6px;flex-wrap:wrap}
+.refill .who span{font-size:11px;font-weight:700;border-radius:999px;padding:1px 10px;background:var(--camel-soft);color:var(--accent)}
+.refill .who span.solo{background:#e6ece9;color:#3f5a4d}
+.refill h3{font-size:18px;margin-top:8px}
+.refill p{font-size:14px;color:var(--muted);margin-top:6px}
+@media (max-width:900px){.refills{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.refills{grid-template-columns:1fr}}
+
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px;align-items:stretch}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:30px 26px;display:flex;flex-direction:column;gap:10px}
+.plan.now{border:2px solid var(--ink);box-shadow:var(--shadow);position:relative}
+.plan.now::before{content:"いまここ";position:absolute;top:-13px;left:24px;background:var(--ink);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:2px 12px}
+.plan .step{all:unset;font-family:var(--num);font-size:14px;letter-spacing:.14em;color:var(--accent)}
+.plan h3{font-size:21px}
+.plan .price{font-family:var(--num);font-size:34px;line-height:1.2}
+.plan .price small{font-family:var(--sans);font-size:14px;color:var(--muted);margin-left:4px}
+.plan ul{display:grid;gap:6px;margin-top:4px}
+.plan li{font-size:14px;padding-left:20px;position:relative}
+.plan li::before{content:"";position:absolute;left:2px;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--camel)}
+.plan .btn{margin-top:auto;min-height:48px;font-size:15px}
+.plan .btn.ghost{background:transparent;color:var(--fg);border:1.5px solid var(--fg)}
+@media (max-width:900px){.plans{grid-template-columns:1fr}}
+
+.media-band{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:32px 36px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.media-band h3{font-size:22px;line-height:1.5}
+.media-band p{color:var(--muted);font-size:15px;margin-top:6px}
+.media-band .btn{background:transparent;color:var(--fg);border:1.5px solid var(--fg);min-height:50px}
+@media (max-width:760px){.media-band{grid-template-columns:1fr}}
+
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{border:1.5px solid #cfc5b8;border-radius:12px;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column;gap:0;background:#fffdf9}
+.seg label b{font-size:16px}
+.seg label span{font-size:12px;color:var(--muted);font-weight:500}
+.seg input:checked+label{border-color:var(--ink);background:var(--camel-soft);box-shadow:inset 0 0 0 1px var(--ink)}
+.seg input:focus-visible+label{outline:3px solid var(--accent);outline-offset:2px}
+.pages{display:flex;flex-wrap:wrap;gap:8px}
+.pages input{position:absolute;opacity:0;width:1px;height:1px}
+.pages label{font-size:14px;font-weight:500;border:1px solid #cfc5b8;border-radius:999px;padding:6px 14px;cursor:pointer;background:#fffdf9}
+.pages input:checked+label{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pages input:focus-visible+label{outline:3px solid var(--accent);outline-offset:2px}
+.fieldset{border:0;padding:0;margin:0;min-width:0}
+.fieldset legend{font-size:14px;font-weight:700;padding:0;margin-bottom:8px}
+.alt{font-size:13px;color:var(--muted);text-align:center;margin-top:14px}
 </style>
 </head>
 <body>
@@ -265,7 +339,7 @@ footer.site .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-
   <symbol id="mark" viewBox="30 20 292 312"><g fill="none" stroke="currentColor" stroke-linejoin="round"><polygon points="176,108 122,40 56,46 56,178 176,314 296,178 296,46 230,40" stroke-width="7"/><polyline points="56,150 176,108 296,150" stroke-width="4"/><circle cx="150" cy="208" r="9" fill="currentColor" stroke="none"/><circle cx="202" cy="208" r="9" fill="currentColor" stroke="none"/><path d="M162 298 Q176 288 190 298 L176 314 Z" fill="currentColor" stroke="none"/><g stroke-width="4" stroke-linecap="round"><line x1="160" y1="274" x2="80" y2="258"/><line x1="192" y1="274" x2="272" y2="258"/><line x1="160" y1="286" x2="84" y2="296"/><line x1="192" y1="286" x2="268" y2="296"/></g></g></symbol>
 </svg>
 
-<div class="topbar"><div class="wrap"><b>取材・掲載は無料です。</b> 掲載料・広告費はいただきません。取材はオンライン60分から。</div></div>
+<div class="topbar"><div class="wrap"><b>お試し版は無料・登録不要です。</b> PDF保存まで無料。印刷・配送をご希望の場合のみ印刷代と送料がかかります。</div></div>
 
 <header class="site">
   <div class="wrap">
@@ -275,13 +349,13 @@ footer.site .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-
       <span class="by">by TETRA</span>
     </a>
     <nav class="gnav" aria-label="ページ内">
-      <a href="#get">手に入るもの</a>
-      <a href="#samples">記事の見本</a>
-      <a href="#about">社長のTEChooとは</a>
-      <a href="#flow">掲載までの流れ</a>
+      <a href="#get">お試し版の中身</a>
+      <a href="#pages">リフィル見本</a>
+      <a href="#about">TEChooとは</a>
+      <a href="#flow">つくり方</a>
       <a href="#faq">よくあるご質問</a>
     </nav>
-    <a class="btn" href="#apply">無料で取材を申し込む</a>
+    <a class="btn" href="#trial">無料でお試し手帳をつくる</a>
   </div>
 </header>
 
@@ -291,21 +365,28 @@ footer.site .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap">
     <div>
-      <span class="target">中小・ベンチャー企業の経営者さまへ</span>
-      <p class="motto">Your planner, your decisions.</p>
-      <h1 id="hero-title"><span class="s">あなたの手帳が、会社の発信になる。</span>社長の手帳を、<br>1ページずつ。</h1>
-      <p class="sub">成功談ではなく、社長が手帳に書いていること（予定・判断メモ・習慣）を取材する経営者メディアです。あなたの「判断の型」を記事にして、そのまま使える手帳テンプレートとしてお渡しします。</p>
-      <ul class="badges">
-        <li>取材・掲載 <b>0</b>円</li>
-        <li>オンライン取材 <b>60</b>分</li>
-        <li>公開前に原稿を確認</li>
-        <li>手帳テンプレート付き</li>
-      </ul>
-      <div class="hero-cta">
-        <a class="btn" href="#apply">無料で取材を申し込む <small>1分で入力</small></a>
-        <a class="link" href="#samples">記事の見本を見る</a>
-        <p class="cta-note">取材中の売り込みは一切ありません。</p>
+      <span class="target">中小企業の経営者・個人事業主の方へ</span>
+      <p class="motto">Your planner, your business.</p>
+      <h1 id="hero-title"><span class="s">市販の手帳に、会社の数字は書けない。</span>自社の手帳を、<br>3分で試作。</h1>
+      <p class="sub">年間目標、月次の売上、週の予定と判断メモ、会社の方針。経営に必要なページだけを選んで、あなたの会社・事業専用の手帳をつくれます。お試し版は無料・登録不要です。</p>
+      <div class="paths" role="group" aria-label="使い方を選ぶ">
+        <a class="path" href="#trial" data-seg="company">
+          <span class="k">FOR COMPANY</span><b>自社で使う</b>
+          <span class="d">経営計画・方針・社員手帳のお試し版</span>
+          <span class="go">お試し版をつくる</span>
+        </a>
+        <a class="path" href="#trial" data-seg="solo">
+          <span class="k">FOR SOLO</span><b>個人事業主として使う</b>
+          <span class="d">目標・売上・予定を1冊にまとめるお試し版</span>
+          <span class="go">お試し版をつくる</span>
+        </a>
       </div>
+      <ul class="badges">
+        <li>お試し版 <b>0</b>円</li>
+        <li>登録不要</li>
+        <li>約 <b>3</b>分で試作</li>
+        <li><b>8</b>サイズに対応</li>
+      </ul>
     </div>
 
     <div class="hero-visual" aria-hidden="true">
@@ -314,22 +395,22 @@ footer.site .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-
           <div class="rings"><span></span><span></span><span></span><span></span></div>
           <div class="spread">
             <div class="page">
-              <div class="ph"><b>Mon 12.14</b><span>WEEKLY</span></div>
-              <div class="row"><span class="t">5:30</span><span class="hand">今週“考えること”を3つ書く</span></div>
-              <div class="row"><span class="t">8:00</span><span class="hand hl">幹部MTG（30分厳守）</span></div>
-              <div class="row"><span class="t">10:00</span><span class="hand">新卒面接 ×2</span></div>
-              <div class="row"><span class="t">13:00</span><span class="hand">取引先A 社長と会食</span></div>
-              <div class="row"><span class="t">15:00</span><span class="hand">現場を歩く・予定は入れない</span></div>
-              <div class="row"><span class="t">18:00</span><span class="hand">家族と夕食（固定）</span></div>
+              <div class="ph"><b>2027 Goals</b><span>今期の目標</span></div>
+              <div class="row"><span class="t">売上</span><span class="hand">1.2億円（前期比115%）</span></div>
+              <div class="row"><span class="t">粗利</span><span class="hand hl">4,800万円</span></div>
+              <div class="row"><span class="t">人</span><span class="hand">新卒2名・中途1名</span></div>
+              <div class="box"><p>今期の方針</p><span class="hand">お客様の「次の一手」まで提案する</span></div>
+              <div class="box"><p>やらないこと</p><span class="hand">値引きで取る仕事</span></div>
             </div>
             <div class="page">
-              <div class="ph"><b>Decision</b><span>判断メモ</span></div>
-              <div class="box"><p>状況</p><span class="hand">新店の出店、今期か来期か</span></div>
-              <div class="box"><p>判断の基準</p><span class="hand">10年後の社員が誇れるか？</span></div>
-              <div style="margin-top:10px;display:grid;gap:6px">
-                <span class="chk on hand">断る予定を先に決める</span>
-                <span class="chk on hand">数字は朝いちばんに見る</span>
-                <span class="chk hand">月4回以上の会食はしない</span>
+              <div class="ph"><b>Mon 1.11</b><span>WEEKLY</span></div>
+              <div class="row"><span class="t">8:00</span><span class="hand">月次の数字を見る</span></div>
+              <div class="row"><span class="t">10:00</span><span class="hand">幹部MTG（30分）</span></div>
+              <div class="row"><span class="t">14:00</span><span class="hand">現場・予定なし</span></div>
+              <div style="margin-top:8px;display:grid;gap:6px">
+                <span class="chk on hand">請求書を送る</span>
+                <span class="chk on hand">新店の判断は来週</span>
+                <span class="chk hand">採用面接の日程</span>
               </div>
             </div>
           </div>
@@ -344,32 +425,35 @@ footer.site .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-
   <div class="wrap">
     <div class="center">
       <p class="eyebrow">What you get</p>
-      <h2 class="h2" id="get-title">取材を受けて終わりではなく、<br>「記事」と「自社の手帳」が手元に残ります</h2>
+      <h2 class="h2" id="get-title">見て終わりではなく、<br>「自分の会社の手帳」が手元に残ります</h2>
+      <p class="lead">使い方に合わせて、最初から必要なページがそろった状態で始められます。どのページも、あとから自由に入れ替え・追加できます。</p>
     </div>
     <div class="get-grid">
       <article class="card">
-        <span class="tag">記事</span>
-        <h3>社長の考え方が伝わるインタビュー記事</h3>
-        <p>経歴や成功談よりも、「何を基準に、どう決めているか」を手帳を手がかりに掘り下げます。採用ページや営業資料にそのまま使えます。</p>
+        <span class="tag">自社で使う</span>
+        <h3>会社の数字と方針を、全員の手帳に</h3>
+        <p>社長の手帳としても、社員に配る手帳としても使えるお試し版です。会社のルールや方針を、毎日開く場所に置けます。</p>
         <ul>
-          <li>社長インタビュー記事（写真付き）</li>
-          <li>連載「手帳拝見」への掲載（社長の1週間・朝のルーティン・愛用の道具）</li>
-          <li>二次利用OK（採用サイト・会社案内・SNS）</li>
+          <li>経営理念・今期の方針ページ</li>
+          <li>今期の目標と月別の目標・実績表</li>
+          <li>年間スケジュール・週間予定</li>
+          <li>判断メモ・決断ノート</li>
         </ul>
       </article>
       <article class="card">
-        <span class="tag">手帳テンプレート</span>
-        <h3>あなたの「型」を、TEChooのリフィルに</h3>
-        <p>取材で見えた時間の使い方や判断の基準を、システム手帳のリフィルにまとめてお渡しします。社長ご自身はもちろん、幹部や社員とも共有できます。</p>
+        <span class="tag">個人事業主として使う</span>
+        <h3>目標・売上・予定を、1冊にまとめる</h3>
+        <p>予定はスマホ、売上はExcel、考えはメモ帳…とバラバラになりがちな情報を、1冊で見渡せるお試し版です。</p>
         <ul>
-          <li>社長の週間・判断メモのテンプレート</li>
-          <li>A5・バイブル・ミニ6など好きなサイズで出力</li>
-          <li>PDFで保存、または印刷してお届け（印刷・送料は別）</li>
+          <li>年間目標・やりたいことリスト</li>
+          <li>月別の売上・入金チェック表</li>
+          <li>週間予定と「今週のひとこと判断」</li>
+          <li>朝のルーティン・ふり返りページ</li>
         </ul>
       </article>
     </div>
-    <p class="pack"><span>インタビュー記事 ＋ 社長専用の手帳テンプレート　すべて無料</span></p>
-    <div class="center" style="margin-top:32px"><a class="btn" href="#apply">無料で取材を申し込む</a></div>
+    <p class="pack"><span>選ぶだけで完成。PDFで保存して、自宅のプリンターで印刷できます</span></p>
+    <div class="center" style="margin-top:32px"><a class="btn" href="#trial">無料でお試し手帳をつくる</a></div>
   </div>
 </section>
 
@@ -378,39 +462,60 @@ footer.site .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-
   <div class="wrap">
     <div class="center">
       <p class="eyebrow">Is this you?</p>
-      <h2 class="h2" id="pain-title">社長の考え、社外にも社内にも<br>届いていますか？</h2>
+      <h2 class="h2" id="pain-title">こんな「手帳の悩み」、ありませんか？</h2>
     </div>
     <ul class="pain-list">
-      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="4" fill="none" stroke="#8a5a34" stroke-width="2"/><path d="M5 10.5l3.2 3L15 6.5" fill="none" stroke="#8a5a34" stroke-width="2.4"/></svg>採用ページに、社長の顔や考え方がほとんど載っていない</li>
-      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="4" fill="none" stroke="#8a5a34" stroke-width="2"/><path d="M5 10.5l3.2 3L15 6.5" fill="none" stroke="#8a5a34" stroke-width="2.4"/></svg>理念は掲げているが、「どう判断する社長なのか」までは伝わっていない</li>
-      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="4" fill="none" stroke="#8a5a34" stroke-width="2"/><path d="M5 10.5l3.2 3L15 6.5" fill="none" stroke="#8a5a34" stroke-width="2.4"/></svg>発信が大事なのはわかっているが、書く時間がない</li>
-      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="4" fill="none" stroke="#8a5a34" stroke-width="2"/><path d="M5 10.5l3.2 3L15 6.5" fill="none" stroke="#8a5a34" stroke-width="2.4"/></svg>BtoBの商談で、会社を信頼してもらうきっかけが欲しい</li>
-      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="4" fill="none" stroke="#8a5a34" stroke-width="2"/><path d="M5 10.5l3.2 3L15 6.5" fill="none" stroke="#8a5a34" stroke-width="2.4"/></svg>「社長が何を考えているかわからない」と社員に言われたことがある</li>
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="4" fill="none" stroke="#8a5a34" stroke-width="2"/><path d="M5 10.5l3.2 3L15 6.5" fill="none" stroke="#8a5a34" stroke-width="2.4"/></svg>市販の手帳は予定欄ばかりで、売上や目標を書く場所がない</li>
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="4" fill="none" stroke="#8a5a34" stroke-width="2"/><path d="M5 10.5l3.2 3L15 6.5" fill="none" stroke="#8a5a34" stroke-width="2.4"/></svg>経営計画や方針をつくっても、社員が持ち歩かず見返されない</li>
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="4" fill="none" stroke="#8a5a34" stroke-width="2"/><path d="M5 10.5l3.2 3L15 6.5" fill="none" stroke="#8a5a34" stroke-width="2.4"/></svg>予定・数字・考えごとが、アプリやメモにバラバラに散らばっている</li>
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="4" fill="none" stroke="#8a5a34" stroke-width="2"/><path d="M5 10.5l3.2 3L15 6.5" fill="none" stroke="#8a5a34" stroke-width="2.4"/></svg>オリジナルの社員手帳をつくりたいが、デザインや印刷の手配が大変そう</li>
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="4" fill="none" stroke="#8a5a34" stroke-width="2"/><path d="M5 10.5l3.2 3L15 6.5" fill="none" stroke="#8a5a34" stroke-width="2.4"/></svg>Excelで自作してみたが、手帳のサイズに合わず続かなかった</li>
     </ul>
-    <p class="because">社長の判断基準は、たいてい<em>社長の手帳の中</em>にあります。<br>それを、言葉にして外へ出しませんか。</p>
+    <p class="because">必要なのは、もっと高い手帳ではなく、<br><em>自分の会社に合わせた中身</em>です。</p>
   </div>
 </section>
 
-<!-- SAMPLES -->
-<section id="samples" aria-labelledby="samples-title">
+<!-- REFILL SAMPLES -->
+<section id="pages" aria-labelledby="pages-title">
   <div class="wrap">
     <div class="center">
-      <p class="eyebrow">Samples</p>
-      <h2 class="h2" id="samples-title">掲載される記事は3つの形</h2>
-      <p class="lead">取材の内容に合わせて、いちばん社長らしさが伝わる形でまとめます。読者が明日から真似できる「実務の型」として届けます。</p>
+      <p class="eyebrow">Refills</p>
+      <h2 class="h2" id="pages-title">お試し版に入るリフィルの見本</h2>
+      <p class="lead">経営者への取材から生まれた「社長の手帳の型」をもとにしたページです。選んだ使い方に合わせて、最初からセットされます。</p>
     </div>
-    <div class="samples">
-      <article class="sample">
-        <div class="thumb" aria-hidden="true"><div class="mini"><b>「予定より先に“考える時間”を書く」</b>創業15年、社員を3倍にした社長の時間術<br><span class="hand">― 手帳の1ページ目は「やらないこと」</span></div></div>
-        <div class="body"><p class="kind">Interview</p><h3>社長インタビュー</h3><p>事業の転機、組織づくり、承継。社長の言葉で、会社の考え方を伝えるメインの記事です。</p></div>
+    <div class="refills">
+      <article class="refill">
+        <div class="thumb" aria-hidden="true"><div class="sheet"><div class="st">Goals <small>今期の目標</small></div>
+          <table><tr><th>売上</th><td class="hand">1.2億円</td></tr><tr><th>粗利</th><td class="hand">4,800万円</td></tr><tr><th>利益</th><td class="hand">900万円</td></tr><tr><th>人</th><td class="hand">+3名</td></tr></table>
+          <div class="lines" style="height:60px;margin-top:6px"></div></div></div>
+        <div class="body"><div class="who"><span>自社</span><span class="solo">個人事業主</span></div><h3>今期の目標</h3><p>売上・粗利・利益と、人や設備の計画を1ページに。</p></div>
       </article>
-      <article class="sample">
-        <div class="thumb" aria-hidden="true"><div class="mini"><b>手帳拝見：社長の1週間</b><span class="hand">月 5:30 読書<br>火 幹部と1on1<br>水 現場の日（予定なし）<br>金 来週の“断る予定”を決める</span></div></div>
-        <div class="body"><p class="kind">Planner</p><h3>手帳拝見</h3><p>社長の1週間、朝のルーティン、愛用の道具。手帳の見開きをそのまま公開する連載です。</p></div>
+      <article class="refill">
+        <div class="thumb" aria-hidden="true"><div class="sheet"><div class="st">Monthly <small>月別 目標・実績</small></div>
+          <table><tr><th></th><th>目標</th><th>実績</th><th>累計</th></tr><tr><th>4月</th><td class="hand">900</td><td class="hand">940</td><td class="hand">940</td></tr><tr><th>5月</th><td class="hand">950</td><td class="hand">910</td><td class="hand">1,850</td></tr><tr><th>6月</th><td></td><td></td><td></td></tr><tr><th>7月</th><td></td><td></td><td></td></tr></table></div></div>
+        <div class="body"><div class="who"><span>自社</span><span class="solo">個人事業主</span></div><h3>月別の目標・実績表</h3><p>毎月の数字を書き込み、累計で達成度を確かめます。</p></div>
       </article>
-      <article class="sample">
-        <div class="thumb" aria-hidden="true"><div class="mini"><b>決断ノート：赤字店舗を閉めた夜</b><div class="grid4"><span>① 状況</span><span>② 選択肢</span><span>③ 決断</span><span>④ その後</span></div></div></div>
-        <div class="body"><p class="kind">Decision</p><h3>決断ノート</h3><p>「状況・選択肢・決断・その後」の4ページで、ひとつの決断をケーススタディとして残します。</p></div>
+      <article class="refill">
+        <div class="thumb" aria-hidden="true"><div class="sheet"><div class="st">Policy <small>会社の方針</small></div>
+          <p class="hand">1. お客様に関する方針</p><p class="hand" style="opacity:.75">　迷ったら、お客様の「次」を考える</p>
+          <p class="hand" style="margin-top:4px">2. 商品に関する方針</p><p class="hand" style="opacity:.75">　売れ筋より、続けて頼まれるものを</p>
+          <div class="lines" style="height:50px;margin-top:6px"></div></div></div>
+        <div class="body"><div class="who"><span>自社</span></div><h3>理念・方針ページ</h3><p>お客様・商品・販売などの方針を、社員がいつでも開ける場所に。</p></div>
+      </article>
+      <article class="refill">
+        <div class="thumb" aria-hidden="true"><div class="sheet"><div class="st">Weekly <small>週間＋判断メモ</small></div>
+          <div class="g2"><div><p>月</p><span class="hand">幹部MTG</span></div><div><p>判断メモ</p><span class="hand">新店は来期</span></div><div><p>火</p><span class="hand">商談2件</span></div><div><p>今週やらない</p><span class="hand">会食</span></div></div></div></div>
+        <div class="body"><div class="who"><span>自社</span><span class="solo">個人事業主</span></div><h3>週間予定＋判断メモ</h3><p>予定の横に「今週決めたこと・やらないこと」を残します。</p></div>
+      </article>
+      <article class="refill">
+        <div class="thumb" aria-hidden="true"><div class="sheet"><div class="st">Decision <small>決断ノート</small></div>
+          <div class="g2"><div><p>① 状況</p></div><div><p>② 選択肢</p></div><div><p>③ 決断</p></div><div><p>④ その後</p></div></div></div></div>
+        <div class="body"><div class="who"><span>自社</span><span class="solo">個人事業主</span></div><h3>決断ノート</h3><p>大きな判断を4つの欄で残し、あとで見返せるようにします。</p></div>
+      </article>
+      <article class="refill">
+        <div class="thumb" aria-hidden="true"><div class="sheet"><div class="st">Money <small>売上・入金チェック</small></div>
+          <table><tr><th>取引先</th><th>請求</th><th>入金</th></tr><tr><td class="hand">A社</td><td class="hand">✓ 1/5</td><td class="hand">✓ 1/31</td></tr><tr><td class="hand">B社</td><td class="hand">✓ 1/8</td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table></div></div>
+        <div class="body"><div class="who"><span class="solo">個人事業主</span></div><h3>売上・入金チェック表</h3><p>請求したか、入金されたかをひと目で確かめられます。</p></div>
       </article>
     </div>
   </div>
@@ -423,18 +528,18 @@ footer.site .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-
       <p class="eq">About the name</p>
       <p class="big">TEChoo</p>
       <p class="formula"><b>Techo</b>（手帳）× <b>Choose</b>（選ぶ）</p>
-      <p class="note">TEChooは、手帳の中身を自分で選んでつくれるサービスです。「社長のTEChoo」は、その入口として、社長が手帳に何を書き、何を選んでいるのかをひらく経営者メディアです。</p>
+      <p class="note">TEChooは、手帳の中身を自分で選んでつくれるサービスです。ブラウザで組み立てて、PDFで保存するか、印刷してお届けします。ソフトのインストールは不要です。</p>
     </div>
     <div>
-      <p class="eyebrow">What is 社長のTEChoo</p>
-      <h2 class="h2" id="about-title">成功談ではなく、<br>「手帳の中身」を取材します</h2>
+      <p class="eyebrow">Why TEChoo</p>
+      <h2 class="h2" id="about-title">市販の手帳でも、Excelでもなく、<br>「選んでつくる」手帳</h2>
       <table class="cmp">
-        <thead><tr><th scope="col"></th><th scope="col">よくある社長インタビュー</th><th scope="col" class="us">社長のTEChoo</th></tr></thead>
+        <thead><tr><th scope="col"></th><th scope="col">市販の手帳</th><th scope="col">Excelで自作</th><th scope="col" class="us">TEChoo</th></tr></thead>
         <tbody>
-          <tr><th scope="row">切り口</th><td>経歴・成功談</td><td class="us">予定・判断メモ・習慣</td></tr>
-          <tr><th scope="row">読者が得るもの</th><td>読み物としての面白さ</td><td class="us">明日から真似できる実務の型</td></tr>
-          <tr><th scope="row">手元に残るもの</th><td>記事だけ</td><td class="us">記事 ＋ 手帳テンプレート</td></tr>
-          <tr><th scope="row">費用</th><td>掲載料がかかることが多い</td><td class="us">無料</td></tr>
+          <tr><th scope="row">中身</th><td>決まっている</td><td>自由だが手間</td><td class="us">選ぶだけで自由</td></tr>
+          <tr><th scope="row">数字・方針</th><td>書く欄がない</td><td>表はつくれる</td><td class="us">専用ページあり</td></tr>
+          <tr><th scope="row">サイズ</th><td>商品ごと</td><td>合わせにくい</td><td class="us">8サイズ・余白も自動</td></tr>
+          <tr><th scope="row">社員に配る</th><td>名入れ程度</td><td>印刷が大変</td><td class="us">印刷・お届けまで</td></tr>
         </tbody>
       </table>
     </div>
@@ -446,15 +551,15 @@ footer.site .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-
   <div class="wrap">
     <div class="center">
       <p class="eyebrow">Effects</p>
-      <h2 class="h2" id="eff-title">掲載すると、こんな場面で役に立ちます</h2>
+      <h2 class="h2" id="eff-title">自社の手帳を持つと、こう変わります</h2>
     </div>
     <div class="effects">
-      <div class="effect"><p class="no">01</p><h3>採用</h3><p>社長の人柄と判断基準が伝わり、考え方に共感した人が応募してくれるようになります。</p></div>
-      <div class="effect"><p class="no">02</p><h3>商談・信頼づくり</h3><p>初めての取引先にも、記事を送るだけで会社の姿勢を知ってもらえます。</p></div>
-      <div class="effect"><p class="no">03</p><h3>社内への浸透</h3><p>記事と手帳テンプレートを社員と共有すれば、社長と同じ基準で判断できる人が増えます。</p></div>
-      <div class="effect"><p class="no">04</p><h3>自分の型の棚卸し</h3><p>取材で話すことで、無意識にしていた時間の使い方や判断の癖が言葉になります。</p></div>
-      <div class="effect"><p class="no">05</p><h3>社長同士のつながり</h3><p>掲載社長限定の交流会やセミナーで、同じ悩みを持つ経営者と出会えます。</p></div>
-      <div class="effect"><p class="no">06</p><h3>発信の手間ゼロ</h3><p>話すだけで、構成・執筆・撮影はすべて編集部が担当します。</p></div>
+      <div class="effect"><p class="no">01</p><h3>数字が毎日目に入る</h3><p>目標と実績を手帳に書くことで、月末になって慌てることが減ります。</p></div>
+      <div class="effect"><p class="no">02</p><h3>判断がぶれにくくなる</h3><p>方針や「やらないこと」が手元にあるので、迷ったときに立ち返れます。</p></div>
+      <div class="effect"><p class="no">03</p><h3>社員と同じ方向を向ける</h3><p>社員手帳に方針を入れれば、社長と同じ基準で動ける人が増えます。</p></div>
+      <div class="effect"><p class="no">04</p><h3>情報が1冊にまとまる</h3><p>予定・売上・メモがバラバラにならず、ひと目で見渡せます。</p></div>
+      <div class="effect"><p class="no">05</p><h3>採用・内定者フォローに</h3><p>会社の考え方が詰まった手帳は、そのまま採用ツールにもなります。</p></div>
+      <div class="effect"><p class="no">06</p><h3>ふり返りが習慣になる</h3><p>決断ノートやふり返りページで、自分の判断の癖が見えてきます。</p></div>
     </div>
   </div>
 </section>
@@ -463,69 +568,81 @@ footer.site .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-
 <section class="flow" id="flow" aria-labelledby="flow-title">
   <div class="wrap">
     <div class="center">
-      <p class="eyebrow">Flow</p>
-      <h2 class="h2" id="flow-title">お申し込みから掲載まで</h2>
-      <p class="lead">準備は手帳を用意していただくだけ。紙でも、スマホのカレンダーやメモでも大丈夫です。</p>
+      <p class="eyebrow">How to make</p>
+      <h2 class="h2" id="flow-title">お試し版のつくり方</h2>
+      <p class="lead">ブラウザだけで完結します。パソコンでもスマホでもつくれます。</p>
     </div>
     <ol class="steps">
-      <li class="step"><p class="n">STEP<b>01</b></p><div><h3>お申し込み<span class="time">1分</span></h3><p>このページのフォームから。担当者よりメールで日程をご案内します。</p></div></li>
-      <li class="step"><p class="n">STEP<b>02</b></p><div><h3>事前シートのご記入<span class="time">15分</span></h3><p>最近の1週間の予定と、手帳の写真（見せられる範囲で）をお送りください。</p></div></li>
-      <li class="step"><p class="n">STEP<b>03</b></p><div><h3>オンライン取材<span class="time">60分</span></h3><p>手帳をひらきながら、編集者が「なぜそう決めたのか」をうかがいます。</p></div></li>
-      <li class="step"><p class="n">STEP<b>04</b></p><div><h3>原稿のご確認</h3><p>公開前に必ず原稿をお送りします。載せたくない内容は削除・修正できます。</p></div></li>
-      <li class="step"><p class="n">STEP<b>05</b></p><div><h3>記事公開・手帳テンプレートのお渡し</h3><p>記事を公開し、社長専用の手帳テンプレートをTEChooでお渡しします。</p></div></li>
+      <li class="step"><p class="n">STEP<b>01</b></p><div><h3>使い方を選ぶ<span class="time">10秒</span></h3><p>「自社で使う」か「個人事業主として使う」かを選びます。必要なページが自動でセットされます。</p></div></li>
+      <li class="step"><p class="n">STEP<b>02</b></p><div><h3>サイズとページを選ぶ<span class="time">約3分</span></h3><p>A5・バイブル・ミニ6など8サイズから選び、ページを足したり外したりします。迷ったら15問の手帳診断もどうぞ。</p></div></li>
+      <li class="step"><p class="n">STEP<b>03</b></p><div><h3>PDFで保存、または印刷を注文</h3><p>実寸のPDFを保存して自宅で印刷できます（無料）。印刷してお届けする場合は、印刷代と送料がかかります。</p></div></li>
     </ol>
     <div class="promise">
       <svg style="color:var(--fg)" aria-hidden="true"><use href="#mark"/></svg>
-      <div><b>取材中に売り込みはしません。</b><p>社長のTEChooは掲載料ではなく、TEChooを気に入っていただいた方へのサービスで運営しています。取材の場では、社長のお話をうかがうことだけに集中します。</p></div>
+      <div><b>お試し版は、ずっと無料で使えます。</b><p>会員登録もクレジットカードの入力も不要です。つくった手帳はお使いのブラウザに保存されます（大切なものは「書き出し」でファイルに保存してください）。</p></div>
     </div>
   </div>
 </section>
 
-<!-- OPERATOR -->
-<section aria-labelledby="op-title">
+<!-- PLANS -->
+<section aria-labelledby="plan-title">
   <div class="wrap">
-    <p class="eyebrow">About us</p>
-    <div class="op-grid">
-      <div>
-        <h2 class="h2" id="op-title">手帳をつくるサービス<br>「TEChoo」が運営しています</h2>
-        <p class="lead">TEChooは、システム手帳のリフィルをブラウザでつくり、PDF保存や印刷・お届けまでできるサービスです。手帳をつくる私たちだから、社長の手帳の中身を「真似できる型」にしてお返しできます。</p>
-        <div class="guide">
-          <svg style="color:var(--fg)" aria-hidden="true"><use href="#mark"/></svg>
-          <div class="bubble"><b>案内役 Mr.Mouse</b>取材は60分だけ。手帳をひらいて、いつものように話してもらえれば大丈夫ですよ！</div>
-        </div>
+    <div class="center">
+      <p class="eyebrow">Next step</p>
+      <h2 class="h2" id="plan-title">気に入ったら、本格的に</h2>
+      <p class="lead">まずはお試し版で、自分の会社に合うかどうかを確かめてください。</p>
+    </div>
+    <div class="plans">
+      <div class="plan now">
+        <p class="step">STEP 1</p><h3>お試し版</h3>
+        <p class="price">0<small>円・登録不要</small></p>
+        <ul><li>経営者向けテンプレート</li><li>8サイズ・PDF保存</li><li>印刷・お届け（有料）</li></ul>
+        <a class="btn" href="#trial">お試し版をつくる</a>
       </div>
-      <div>
-        <div class="stats">
-          <div class="stat"><p class="v">［00］<small>名</small></p><p>掲載社長</p></div>
-          <div class="stat"><p class="v">［00］<small>業種</small></p><p>掲載業種</p></div>
-          <div class="stat"><p class="v">8<small>サイズ</small></p><p>対応する手帳サイズ</p></div>
-        </div>
-        <p class="ph-note">［ ］内は公開時に実数へ差し替えます。</p>
+      <div class="plan">
+        <p class="step">STEP 2</p><h3>TEChoo 個人</h3>
+        <p class="price">［未定］<small>／月</small></p>
+        <ul><li>社長インタビュー由来のテンプレートが使い放題</li><li>手帳の保存・複数冊の管理</li><li>個人事業主・経営者の方に</li></ul>
+        <a class="btn ghost" href="#faq">くわしく見る</a>
+      </div>
+      <div class="plan">
+        <p class="step">STEP 3</p><h3>TEChoo 法人</h3>
+        <p class="price">［未定］<small>／1名</small></p>
+        <ul><li>オリジナル社員手帳・採用手帳</li><li>理念・方針ページの作成サポート</li><li>まとめて印刷・お届け</li></ul>
+        <a class="btn ghost" href="#trial" data-seg="company">法人で相談する</a>
       </div>
     </div>
+    <p class="ph-note center" style="margin-top:16px">［ ］内は価格確定後に差し替えます。</p>
   </div>
 </section>
 
-<!-- VOICES -->
+<!-- MEDIA + VOICES -->
 <section class="voices" aria-labelledby="voice-title">
   <div class="wrap">
     <div class="center">
       <p class="eyebrow">Voices</p>
-      <h2 class="h2" id="voice-title">掲載した社長の声</h2>
+      <h2 class="h2" id="voice-title">使ってみた方の声</h2>
     </div>
     <div class="voice-grid">
       <article class="voice">
         <span class="sample-label">掲載例・差し替え予定</span>
-        <q>面接で「記事を読みました」と言われるようになった</q>
-        <p>［掲載社長のコメントが入ります。取材を受けたきっかけ、掲載後の変化（採用・商談・社内）を2〜3文で。］</p>
-        <div class="who"><i></i><span>［業種］｜［都道府県］｜代表取締役 ［氏名］</span></div>
+        <q>月の数字を手帳に書くようになって、月末に慌てなくなった</q>
+        <p>［お試し版を使った個人事業主の方のコメントが入ります。どのページを使い、何が変わったかを2〜3文で。］</p>
+        <div class="who"><i></i><span>［業種］｜個人事業主 ［氏名］</span></div>
       </article>
       <article class="voice">
         <span class="sample-label">掲載例・差し替え予定</span>
-        <q>自分の判断の癖が、初めて言葉になった</q>
-        <p>［掲載社長のコメントが入ります。手帳テンプレートを幹部と共有した話など、具体的なエピソードを。］</p>
+        <q>方針のページを入れた社員手帳を、全員に配った</q>
+        <p>［お試し版から法人プランに進んだ会社のコメントが入ります。社員の反応や使い方の変化を具体的に。］</p>
         <div class="who"><i></i><span>［業種］｜［都道府県］｜代表取締役 ［氏名］</span></div>
       </article>
+    </div>
+    <div class="media-band" style="margin-top:40px">
+      <div>
+        <h3>テンプレートのもとは、社長への取材です</h3>
+        <p>経営者メディア「社長のTEChoo」では、社長が手帳に書いている予定・判断メモ・習慣を取材しています。取材を受けたい経営者の方も募集中です（無料）。</p>
+      </div>
+      <a class="btn" href="#">取材について見る</a>
     </div>
   </div>
 </section>
@@ -538,53 +655,63 @@ footer.site .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-
       <h2 class="h2" id="faq-title">よくあるご質問</h2>
     </div>
     <div class="faq">
-      <details><summary><span class="q">Q</span>本当に無料ですか？</summary><p class="a">はい。取材・執筆・撮影・掲載、手帳テンプレートの作成まで無料です。手帳テンプレートを印刷してお届けする場合のみ、印刷代と送料がかかります（PDFでのお渡しは無料）。</p></details>
-      <details><summary><span class="q">Q</span>紙の手帳を使っていなくても大丈夫ですか？</summary><p class="a">大丈夫です。スマホのカレンダー、メモアプリ、付箋など、予定や考えを書き留めているものがあれば取材できます。</p></details>
-      <details><summary><span class="q">Q</span>手帳の中身をすべて公開するのですか？</summary><p class="a">いいえ。お見せいただく範囲は社長が決められます。公開前に原稿と写真を必ずご確認いただき、載せたくない内容は削除・修正します。</p></details>
-      <details><summary><span class="q">Q</span>取材の時間と場所は？</summary><p class="a">オンラインで60分ほどです。写真撮影をご希望の場合は、訪問での取材も相談に応じます（地域により日程調整が必要です）。</p></details>
-      <details><summary><span class="q">Q</span>取材のあとに営業の連絡はありますか？</summary><p class="a">取材中の売り込みはしません。掲載後に、TEChooやセミナーのご案内をメールでお送りすることがあります。不要な場合は配信を停止できます。</p></details>
-      <details><summary><span class="q">Q</span>どんな会社でも掲載してもらえますか？</summary><p class="a">業種・規模は問いません。中小・ベンチャー企業の社長、後継者の方を中心に取材しています。編集方針に合わない場合は、お断りすることがあります。</p></details>
+      <details><summary><span class="q">Q</span>本当に無料ですか？</summary><p class="a">はい。お試し版の作成とPDF保存は無料で、会員登録も不要です。印刷してお届けする場合のみ、印刷代と送料がかかります。</p></details>
+      <details><summary><span class="q">Q</span>どんな手帳で使えますか？</summary><p class="a">リング式（ルーズリーフ）のシステム手帳用のリフィルです。A5・A6・バイブル・ポケット・ミニ6・M5・フランクリン（コンパクト／クラシック）に対応しています。綴じ手帳には対応していません。</p></details>
+      <details><summary><span class="q">Q</span>個人事業主でも使えますか？</summary><p class="a">はい。「個人事業主として使う」を選ぶと、売上・入金チェックや週間予定など、ひとりで事業をする方に向けたページがセットされます。</p></details>
+      <details><summary><span class="q">Q</span>社員に配る手帳もつくれますか？</summary><p class="a">お試し版で中身を確認したうえで、TEChoo法人として社員手帳・採用手帳の作成や、まとめての印刷・お届けをご相談いただけます。</p></details>
+      <details><summary><span class="q">Q</span>つくった手帳はどこに保存されますか？</summary><p class="a">お使いのブラウザに保存されます。別の端末で使う場合や大切な手帳は、「書き出し」でファイルに保存してください。</p></details>
+      <details><summary><span class="q">Q</span>メールアドレスを入力すると営業の連絡が来ますか？</summary><p class="a">お試し版のリンクと使い方のご案内をお送りします。その後、新しいテンプレートやセミナーのお知らせをお送りすることがありますが、いつでも配信を停止できます。</p></details>
     </div>
   </div>
 </section>
 
 <!-- FINAL CTA + FORM -->
-<section class="final" id="apply" aria-labelledby="final-title">
+<section class="final" id="trial" aria-labelledby="final-title">
   <div class="wrap final-grid">
     <div>
-      <p class="eyebrow" style="color:var(--fg)">Apply</p>
-      <h2 id="final-title">今週の手帳を、<br>1ページだけ<br>見せてください。</h2>
+      <p class="eyebrow" style="color:var(--fg)">Try it free</p>
+      <h2 id="final-title">今年の手帳は、<br>自分の会社に<br>合わせてつくる。</h2>
       <ul class="checks">
-        <li>取材・掲載は無料</li>
-        <li>話すだけで、記事と手帳テンプレートが完成</li>
-        <li>公開前に原稿を必ず確認できる</li>
-        <li>取材中の売り込みはしない</li>
+        <li>お試し版は無料・登録不要</li>
+        <li>経営に必要なページが最初からそろう</li>
+        <li>8サイズ対応・PDFで保存できる</li>
+        <li>気に入ったら、社員手帳にも広げられる</li>
       </ul>
     </div>
 
-    <form class="apply" id="applyForm" novalidate>
+    <form class="apply" id="trialForm" novalidate>
       <div id="formBody">
-        <h3>取材お申し込みフォーム</h3>
-        <p class="sub">入力は1分ほどです。担当者よりメールで日程をご案内します。</p>
+        <h3>お試し手帳をつくる</h3>
+        <p class="sub">選んだ内容で、お試し版の手帳をすぐに開けます。リンクはメールでもお送りします。</p>
+        <fieldset class="fieldset">
+          <legend class="sr" style="position:absolute;left:-9999px">使い方</legend>
+          <div class="seg">
+            <input type="radio" name="seg" id="segCompany" value="company" checked><label for="segCompany"><b>自社で使う</b><span>社長・社員の手帳に</span></label>
+            <input type="radio" name="seg" id="segSolo" value="solo"><label for="segSolo"><b>個人事業主</b><span>自分の事業の手帳に</span></label>
+          </div>
+        </fieldset>
         <div class="fields">
-          <div class="field full"><label for="company">会社名<span class="req">必須</span></label><input id="company" name="company" required autocomplete="organization"></div>
+          <div class="field full"><label for="company" id="companyLabel">会社名<span class="req">必須</span></label><input id="company" name="company" required autocomplete="organization"></div>
           <div class="field"><label for="name">お名前<span class="req">必須</span></label><input id="name" name="name" required autocomplete="name"></div>
-          <div class="field"><label for="role">役職<span class="req">必須</span></label><input id="role" name="role" required placeholder="代表取締役 など" autocomplete="organization-title"></div>
           <div class="field"><label for="email">メールアドレス<span class="req">必須</span></label><input id="email" name="email" type="email" required autocomplete="email"></div>
-          <div class="field"><label for="tel">電話番号<span class="opt">任意</span></label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
-          <div class="field"><label for="industry">業種<span class="req">必須</span></label>
-            <select id="industry" name="industry" required><option value="">選択してください</option><option>製造業</option><option>建設・不動産</option><option>IT・SaaS</option><option>卸売・小売</option><option>飲食・宿泊</option><option>医療・介護</option><option>人材・サービス</option><option>士業・コンサル</option><option>その他</option></select></div>
-          <div class="field"><label for="planner">いま使っている手帳<span class="opt">任意</span></label>
-            <select id="planner" name="planner"><option value="">選択してください</option><option>システム手帳</option><option>綴じ手帳</option><option>スマホのカレンダー・アプリ</option><option>使っていない</option></select></div>
-          <div class="field full"><label for="msg">取材で話したいこと<span class="opt">任意</span></label><textarea id="msg" name="msg" placeholder="例：事業承継の1年目に手帳の使い方を変えた話"></textarea></div>
+          <div class="field"><label for="size">手帳のサイズ<span class="req">必須</span></label>
+            <select id="size" name="size" required><option value="">選択してください</option><option>A5</option><option>A6</option><option>バイブル</option><option>ポケット</option><option>ミニ6</option><option>M5</option><option>フランクリン コンパクト</option><option>フランクリン クラシック</option><option value="unknown">わからない</option></select></div>
+          <div class="field" id="staffField"><label for="staff">従業員数<span class="opt">任意</span></label>
+            <select id="staff" name="staff"><option value="">選択してください</option><option>1〜9名</option><option>10〜29名</option><option>30〜99名</option><option>100名以上</option></select></div>
+          <fieldset class="field full fieldset">
+            <legend>入れたいページ<span class="opt">あとで変更できます</span></legend>
+            <div class="pages" id="pageChoices"></div>
+          </fieldset>
         </div>
-        <button class="btn" type="submit">無料で取材を申し込む</button>
-        <p class="privacy">ご入力の情報は、取材のご案内以外には使用しません。<a href="#" class="link" style="font-size:12px">プライバシーポリシー</a></p>
+        <button class="btn" type="submit">無料でお試し手帳をつくる</button>
+        <p class="privacy">ご入力の情報は、お試し版のご案内とサービスのお知らせにのみ使用します。<a href="#" class="link" style="font-size:12px">プライバシーポリシー</a></p>
+        <p class="alt">入力せずに試したい方は <a class="link" style="font-size:13px" href="https://techoo.tetra1.co.jp/" target="_blank" rel="noopener">登録なしでアプリを開く</a></p>
       </div>
       <div class="thanks" id="thanks" role="status" aria-live="polite">
         <svg style="color:var(--fg)" aria-hidden="true"><use href="#mark"/></svg>
-        <h3>お申し込みありがとうございます</h3>
-        <p>担当者より、2営業日以内にメールで日程をご案内します。<br>それまでに、今週の手帳を1ページだけ用意しておいてください。</p>
+        <h3>お試し版の準備ができました</h3>
+        <p id="thanksText">選んだページをセットした手帳を開けます。<br>同じリンクをメールでもお送りしました。</p>
+        <a class="btn" style="margin-top:22px" href="https://techoo.tetra1.co.jp/" target="_blank" rel="noopener">お試し手帳を開く</a>
       </div>
     </form>
   </div>
@@ -596,20 +723,44 @@ footer.site .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-
   <div class="wrap">
     <a class="logo" href="#top"><svg style="color:#f7efe5"><use href="#mark"/></svg><span><span class="pre">社長の</span><span class="name">TEChoo</span></span></a>
     <nav aria-label="フッター">
-      <a href="#about">社長のTEChooとは</a><a href="#flow">掲載までの流れ</a><a href="#faq">よくあるご質問</a><a href="#">運営会社</a><a href="#">プライバシーポリシー</a>
+      <a href="#get">お試し版の中身</a><a href="#flow">つくり方</a><a href="#faq">よくあるご質問</a><a href="#">運営会社</a><a href="#">プライバシーポリシー</a>
     </nav>
-    <p class="copy">© TETRA ｜ 社長のTEChoo ― 経営者の「手帳の中身」をひらくメディア</p>
+    <p class="copy">© TETRA ｜ 社長のTEChoo ― 経営者のための「選んでつくる」手帳</p>
   </div>
 </footer>
 
-<div class="mcta"><a class="btn" href="#apply">無料で取材を申し込む</a></div>
+<div class="mcta"><a class="btn" href="#trial">無料でお試し手帳をつくる</a></div>
 
 <script>
-document.getElementById('applyForm').addEventListener('submit', function (e) {
+const PAGE_SETS = {
+  company: { label: '会社名', pages: ['今期の目標', '月別の目標・実績表', '理念・方針ページ', '年間スケジュール', '週間予定＋判断メモ', '決断ノート'], on: 5 },
+  solo: { label: '屋号（なければお名前）', pages: ['今期の目標', '月別の目標・実績表', '売上・入金チェック表', '週間予定＋判断メモ', '朝のルーティン', '決断ノート'], on: 4 },
+};
+
+function renderPages(seg) {
+  const set = PAGE_SETS[seg];
+  const box = document.getElementById('pageChoices');
+  box.innerHTML = set.pages.map((p, i) => `<input type="checkbox" id="pg${i}" name="pages" value="${p}"${i < set.on ? ' checked' : ''}><label for="pg${i}">${p}</label>`).join('');
+  document.getElementById('companyLabel').firstChild.textContent = set.label;
+  document.getElementById('staffField').style.display = seg === 'company' ? '' : 'none';
+}
+
+function selectSeg(seg) {
+  document.getElementById(seg === 'solo' ? 'segSolo' : 'segCompany').checked = true;
+  renderPages(seg);
+}
+
+document.querySelectorAll('input[name="seg"]').forEach((r) => r.addEventListener('change', () => renderPages(r.value)));
+document.querySelectorAll('[data-seg]').forEach((a) => a.addEventListener('click', () => selectSeg(a.dataset.seg)));
+renderPages('company');
+
+document.getElementById('trialForm').addEventListener('submit', (e) => {
   e.preventDefault();
   const form = e.currentTarget;
   const firstInvalid = [...form.querySelectorAll('[required]')].find((el) => !el.checkValidity());
   if (firstInvalid) { firstInvalid.reportValidity(); firstInvalid.focus(); return; }
+  const n = form.querySelectorAll('input[name="pages"]:checked').length;
+  document.getElementById('thanksText').innerHTML = `選んだ${n}種類のページをセットした手帳を開けます。<br>同じリンクをメールでもお送りしました。`;
   document.getElementById('formBody').style.display = 'none';
   document.getElementById('thanks').style.display = 'block';
 });
